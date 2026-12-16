@@ -1,0 +1,100 @@
+{
+  "username": "ChathurRandul",
+  "name": "CHATHUR",
+  "role": "Full stack developer focused on the back end",
+  "location": "Colombo, Sri Lanka",
+  "about": [
+    {
+      "message": "Building software at Jam",
+      "date": "2026-12-16"
+    },
+    {
+      "message": "Shipping back ends in Java and Spring",
+      "date": "2024-12-01"
+    },
+    {
+      "message": "Shipped APIs, dashboards and blogs",
+      "date": "2023-01-09"
+    },
+    {
+      "message": "Opened this GitHub account",
+      "date": "2017-11-14"
+    }
+  ],
+  "stack": [
+    "Java",
+    "Spring Boot",
+    "C#",
+    ".NET",
+    "Ruby",
+    "Ruby on Rails",
+    "JavaScript",
+    "TypeScript",
+    "React",
+    "Angular",
+    "PostgreSQL",
+    "MySQL",
+    "MongoDB",
+    "Docker",
+    "Git",
+    "Node.js"
+  ],
+  "projects": [
+    {
+      "name": "todo-app",
+      "url": "https://github.com/ChathurRandul/todo-app",
+      "description": "A REST API for tasks, with authentication and MySQL, built on Spring Boot.",
+      "language": "Java",
+      "languageColor": "#b07219",
+      "tags": ["Spring Boot", "MySQL", "REST"]
+    },
+    {
+      "name": "react-blog",
+      "url": "https://github.com/ChathurRandul/react-blog",
+      "description": "A React front end for a blog.",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "tags": ["React", "JavaScript"]
+    },
+    {
+      "name": "angular-firebase-employee-dashboard",
+      "url": "https://github.com/ChathurRandul/angular-firebase-employee-dashboard",
+      "description": "An employee dashboard built with Angular and Firebase.",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "tags": ["Angular", "Firebase", "TypeScript"]
+    },
+    {
+      "name": "fitness-center-management-system",
+      "url": "https://github.com/ChathurRandul/fitness-center-management-system",
+      "description": "A standalone desktop app for running a fitness center.",
+      "language": "Java",
+      "languageColor": "#b07219",
+      "tags": ["JavaFX", "JDBC", "Java"]
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/ChathurRandul",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/chathurr/",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Email",
+      "url": "mailto:chathur.randul@gmail.com",
+      "icon": "email"
+    }
+  ],
+  "portrait": {
+    "file": "avatar.jpeg",
+    "left": 575,
+    "top": 72,
+    "size": 540,
+    "background": 0.84
+  }
+}

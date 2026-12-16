@@ -1,0 +1,17 @@
+{
+  "name": "chathurrandul",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "fetch": "node profile/fetch.mjs",
+    "render": "node profile/render.mjs"
+  },
+  "dependencies": {
+    "sharp": "0.35.6",
+    "simple-icons": "16.11.0",
+    "subset-font": "2.5.0"
+  }
+}
