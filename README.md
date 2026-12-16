@@ -21,19 +21,19 @@
 
 <p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg?v=60b53054" />
-  <img src="profile/cards/stats-light.svg?v=64f8b185" width="49%" alt="214 Commits, 27 PRs, 9 Issues, 3 Stars, 18 Repos. Sample data." />
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg?v=1b06fc54" />
+  <img src="profile/cards/stats-light.svg?v=5025b17b" width="49%" alt="1 Commits, 0 PRs, 0 Issues, 2 Stars, 19 Repos" />
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg?v=c04e68f1" />
-  <img src="profile/cards/languages-light.svg?v=b7d4593d" width="49%" alt="Java 46%, TypeScript 18%, JavaScript 16%, C# 12%, Ruby 8%. Sample data." />
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg?v=789c76cb" />
+  <img src="profile/cards/languages-light.svg?v=41bd3ede" width="49%" alt="Java 51%, JavaScript 24%, CSS 9%, HTML 9%, TypeScript 6%, Other 1%" />
 </picture>
 </p>
 
 <p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg?v=6688d9d9" />
-  <img src="profile/cards/streak-light.svg?v=5fa22c53" width="100%" alt="369 contributions. Current streak 5 days. Longest streak 16 days. Sample data." />
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg?v=8d774294" />
+  <img src="profile/cards/streak-light.svg?v=94cb79ef" width="100%" alt="613 contributions. Current streak 17 days. Longest streak 17 days." />
 </picture>
 </p>
 
