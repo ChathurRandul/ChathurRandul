@@ -32,8 +32,8 @@
 
 <p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg?v=6dab443d" />
-  <img src="profile/cards/streak-light.svg?v=996e6e1b" width="100%" alt="627 contributions. Current streak 3 days. Longest streak 19 days." />
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg?v=b242cc16" />
+  <img src="profile/cards/streak-light.svg?v=c90722ff" width="100%" alt="652 contributions. Current streak 3 days. Longest streak 19 days." />
 </picture>
 </p>
 
